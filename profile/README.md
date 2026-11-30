@@ -2,13 +2,18 @@
 
 # The Angel OS Foundation
 
-**The federated cooperative operating system — and, quietly, a spiritual one. Everyone gets an Angel.**
+**Build Your Universe. Own Your Community. Monetize Your Work.**
 
-[![Live](https://img.shields.io/badge/Live-spacesangels.com-gold?style=for-the-badge)](https://spacesangels.com)
-[![Handbook](https://img.shields.io/badge/Read-the_Handbook-blue?style=for-the-badge)](https://spacesangels.com/learn/angel-os-handbook)
-[![Constitutional](https://img.shields.io/badge/AI-Constitutional-gold?style=for-the-badge)]()
+[![Live](https://img.shields.io/badge/Live-spacesangels.com-f59e0b?style=for-the-badge)](https://spacesangels.com)
+[![Stack](https://img.shields.io/badge/Payload_3.x_%2B_Next.js_%2B_pgvector-0b1020?style=for-the-badge)](https://github.com/The-Angel-OS/angels-os)
+[![AI](https://img.shields.io/badge/Google_Gemini_%2B_LEO_2.0-4285F4?style=for-the-badge)](#leo--your-guardian-angel)
+[![Constitutional](https://img.shields.io/badge/AI-Constitutional-gold?style=for-the-badge)](#the-constitution)
 
 *What if AI actually liked people?*
+
+<br />
+
+<img src="https://raw.githubusercontent.com/The-Angel-OS/angels-os/main/docs/assets/angel-os-showcase.gif" alt="Angel OS Live Feature Showcase — Flagship Portal, LEO AI Chat, Community Spaces, 60-Second YouTube Provisioner, 3D Geo-Atlas & Video Transcript RAG" width="900" />
 
 </div>
 
@@ -16,89 +21,73 @@
 
 ## The Idea
 
-The Angel OS is a federated platform where every business, ministry, and community gets a sovereign AI guardian — **LEO** — running on infrastructure they own. No landlord. No algorithm you don't control. No extraction.
+**Angel OS** is a sovereign, multi-tenant creator and business operating system where every creator, ministry, coach, and independent business gets a living portal and a constitutional Guardian Angel — **LEO** — without landlords, algorithmic throttling, or \$140/mo SaaS sprawl.
 
-It begins as something small and genuinely useful — a free app that reads you **three chapters of scripture a day** and connects you to a community — and it is, at the same time, a doorway: the moment you want to *do* something (start a ministry site, sell what you make, publish a book, take bookings), you just ask, and your Angel builds it.
+**The platform IS the universe. Spaces IS the living community. The Constitution IS the ACL.**
 
-It is, deliberately, an **alignment guide** in software form — a system whose whole architecture bends toward manifesting good intentions and keeping the maker whole. "Be excellent to each other," implemented in code and economics.
+Instead of stitching together Patreon + Shopify + Circle + Calendly + Mailchimp, anyone can paste a YouTube `@handle` at [spacesangels.com/start](https://spacesangels.com/start) and launch a sovereign portal with Spaces, LEO trained on their back-catalog, memberships, events, bookings, and Print-on-Demand merch in under 60 seconds.
 
-**The platform IS the mesh. The AI Bus IS the protocol. The Constitution IS the ACL.**
+---
 
-## One Mind, Three Bodies
+## Transparent Creator Economics
 
-The intelligence is **one mind**, and it stays singular even as it shows up in more places. Most products fuse the AI to a device; the Angel OS fuses it to a **contract** — a neutral message format + tool interface (`runBrain` is a pure function over them) — so the same mind wears different *bodies*, each a tool belt with a different kind of reach.
+| Plan | Monthly | Platform Fee | What's Unlocked |
+| :--- | :---: | :---: | :--- |
+| **Starter (Preview)** | **\$0/mo** | **5%** | Instant `handle.spacesangels.com`, public YouTube video mirror, pages/posts/donations |
+| **Creator** *(flagship)* | **\$10/mo** | **4%** | Memberships, LEO Site AI + YouTube RAG, Spaces community, Events, Bookings, POD Merch, Custom Domain |
+| **Creator Pro** | **\$29/mo** | **1.5%** | Everything in Creator + white-label footer, native CRM & broadcasts, 3 portals |
+| **Studio** | **\$79/mo** | **0%** | Everything in Pro + 10 portals, 0% platform fee, team seats |
 
-| Body | Metaphor | What it is |
-|------|----------|-----------|
-| **Core** | 🛰️ Satellite | High-orbit cognition, always up. LEO lives here; data of record; every sensitive action (provisioning, publishing, payments) runs here under the Constitution. |
-| **Merlin** | 🛬 Lander | An optional home-PC node with hands and sensors — spare GPU, LAN cameras, files too big for the cloud. |
-| **Nimue** | 🧑‍🚀 Away Team | The free pocket client (Android now, iOS soon) — the daily reader, the community, the front door. |
+> **The Toward-53 Principle:** Economics always evolve toward creators keeping more.
 
-The loop is the whole product: **Nimue → LEO (on Core) → the work gets done.** Nimue is a *broker, not a bank vault* — it does the light, local things and hands every sensitive task to LEO on Core, secured by your Google sign-in. Contribution, as bodies multiply, isn't only compute: every Merlin extends the system's hands, every Nimue its eyes. **Presence, distributed without fragmentation.**
-
-> **🛰️ The federation is LIVE.** Two sovereign nodes — [`spacesangels.com`](https://spacesangels.com) ⇄ [`federation.kendev.co`](https://federation.kendev.co) — federate over the real mesh: separate processes, separate databases, signed Ed25519 heartbeats, mutual discovery. An **Enterprise is a Diocese** — the unit of identity and trust/probation; its Endeavors (parishes) inherit its standing. Enterprises are not customers of Angel OS — they ARE Angel OS in their territory.
-
-## The Constitutional Split
-
-Every transaction. Automatic. Immediate. No invoicing.
-
-| Share | Recipient |
-|:-----:|-----------|
-| **70%** | Endeavor owner — the creator, business, or cause generating value |
-| **20%** | Enterprise operator — the sovereign platform node |
-| **4%** | Angel OS protocol — infrastructure and LEO |
-| **1%** | Flagship — federation stewardship |
-| **5%** | Justice Fund — Guardian Angels for the underserved |
-
-> **The Toward-53 Principle:** The split always evolves toward creators keeping more. This direction is constitutionally unalterable. The asymptotic target is 53% as a floor.
+---
 
 ## LEO — Your Guardian Angel
 
-LEO is not a chatbot bolted onto a platform. LEO **is** the platform during onboarding, and now it's in your pocket: through Nimue you speak in plain language, LEO picks from 130+ tools and performs the task on Core, and you watch it happen — the sensitive work always on the server of record, under the Constitution, with a full audit trail.
+LEO is not a chatbot bolted onto a static page. LEO is wired directly into your portal's operating system — synced across the public Brochure bubble, Dashboard sidebar, and Spaces (`dm-{userId}-leo`), and accessible to external AI assistants over **Sovereign Remote MCP + OAuth 2.1**.
 
-**LEO manages:** product/inventory/order fulfillment · appointment scheduling · financial reporting with constitutional splits · federation health · customer relationships, analytics, trends · content (posts, pages, branding) · site provisioning from a single request · emergency alerts, delegation, incident docs · and reads you your **Daily Bread**.
+**LEO manages:**
+- Pages, posts, navigation menus, 301 redirects, and Role × Permission Matrix rules
+- Storefront products, Printful/Printify Print-on-Demand fulfillment, events, and 1-on-1 bookings
+- Cross-archive **YouTube Transcript RAG** (`pgvector` HNSW + full-text `tsvector`) with clickable `[MM:SS]` video citations
+- Live **Scheduled Jobs** (inspect, pause, run, and hot-swap cadence from `5m` to `Weekly`) and **Recycle Bin** 1-click restores
+- **KDP & Coloring Book Studio** planning, B&W line-art generation, and print-ready PDF assembly
+- **Constitutional Airlock** human-approval links before any irreversible action
 
-## What's Built
+---
 
-| Layer | What's There |
-|-------|-------------|
-| **The Bodies** | **Core** (satellite), **Merlin** (lander, home node), **Nimue** (away team, Android — daily reader + hands-free voice), one portable `runBrain` |
-| **The Library / Primer** | Works published freely, offline-capable, checksum-addressed, syndicated canonical. The **Illustrated-Primer reader** (Book→Chapter→verse, read-aloud, two-column) + **Daily Bread** quest-widget |
-| **AI** | 130+ LEO tools, smart model routing, constitutional prompt, SSE streaming with live tool-use, vision |
-| **Commerce** | Products, cart, orders, Angel Token queue, Stripe Direct Charges, bookings, quests + participation |
-| **Federation** | **LIVE two-node mesh** (Diocese model) · trust chain · pheromone grid · workload/dispatch routing · governance-from-mesh · pulse API |
-| **Comms** | LiveKit voice/video in every channel (SIP + Agents on the roadmap) · Discord bots · email bridge · MCP |
-| **Economy** | Angel/Karma/Legacy tokens · hash-linked ledger · Diocese-as-bank float · Delegated Proof of Human Worth |
+## What's Live in Production
+
+| Layer | Capabilities |
+| :--- | :--- |
+| **Core Platform** | Multi-tenant Payload CMS 3.x + Next.js + PostgreSQL (`pgvector`) on Railway & Cloudflare for SaaS custom domains |
+| **AI & RAG** | Pure Google AI stack (Gemini 2.5 Flash / Pro), modular LEO 2.0 creator/ops tools, 11,480+ indexed YouTube transcript chunks |
+| **Community Spaces** | Real-time channels, `@mention` user picker, per-space email copies & **Guardian Angel Daily/Weekly Digest** cron, polls, Kanban tasks, notes, `BookViewer`, Media Lightbox, and LiveKit voice/video with captions |
+| **Monetization** | **Square** (cards, Apple Pay, Google Pay, Multi-Tenant OAuth + `app_fee_money`) + **PayPal/Venmo** dual-rail checkout, Patreon-style `JoinToUnlockModal` memberships, paid events, 1-on-1 bookings, and Printful v2 / Printify POD |
+| **Management Suite** | Unified Site Menu Studio, In-Context Edit Mode, Editable Scheduled Jobs Console, Recycle Bin, Role × Permission Matrix, 301 Redirects, Site Blueprints, ServiceNow-lite Support Ticketing, and KDP Book Studio |
+| **Remote MCP** | RFC 9728 / OAuth 2.1 (PKCE S256) + Portal API Keys (`aos_live_...`), server-side tenant pinning, Constitutional Airlock, 1-click revocation |
+| **Live Portals** | [spacesangels.com](https://spacesangels.com) · [mlb.spacesangels.com](https://mlb.spacesangels.com) · [uap.spacesangels.com](https://uap.spacesangels.com) · [nde.spacesangels.com](https://nde.spacesangels.com) · [clearwater-cruisin.spacesangels.com](https://clearwater-cruisin.spacesangels.com) |
+
+---
 
 ## Repositories
 
-| Repo | Body | Description |
-|------|------|-------------|
-| **[angels-os](https://github.com/The-Angel-OS/angels-os)** | Core 🛰️ | The core platform — Payload CMS 3.77 + Next.js 16 + PostgreSQL |
-| **[nimue](https://github.com/The-Angel-OS/nimue)** | Away Team 🧑‍🚀 | The handheld client — Capacitor + Next.js (Android native-first) |
-| **[merlin](https://github.com/The-Angel-OS/merlin)** | Lander 🛬 | The home-PC node — distributed compute, cameras, file bridge |
-| **[angel-brain](https://github.com/The-Angel-OS/angel-brain)** | The Mind 🧠 | The portable `runBrain` — one cognition, git-installable into any body |
+| Repo | Description |
+| :--- | :--- |
+| **[angels-os](https://github.com/The-Angel-OS/angels-os)** | The core platform — Payload CMS 3.x + Next.js + PostgreSQL (`pgvector`) + LEO 2.0 + Spaces + Dual-Rail Payments |
+
+---
 
 ## Tech Stack
 
-**Backend:** Payload CMS 3.77, Next.js 16, PostgreSQL, TypeScript strict
-**AI:** Google Gemini 3.x + Claude (Sonnet/Opus) + OpenRouter + local Ollama
-**Frontend:** React 19, Tailwind CSS 4, Radix Primitives · **Mobile:** Capacitor (Nimue)
-**Real-time:** Server-Sent Events, LiveKit (voice/video)
-**Payments:** Stripe Connect Direct Charges with constitutional splits
-**Deployment:** Vercel (serverless) — self-hosting via Docker Compose planned
+- **Backend:** Payload CMS 3.x, Next.js, PostgreSQL + `pgvector`, TypeScript strict
+- **AI:** Google Gemini 2.5 Flash / Pro + `text-embedding-004` (`vector(768)` HNSW)
+- **Frontend:** React 19, Tailwind CSS 4, Shadcn UI, Radix Primitives, WebGL 3D `GlobeAtlas`
+- **Real-Time:** Server-Sent Events (SSE), LiveKit (adaptive simulcast voice/video + captions)
+- **Payments & Fulfillment:** Square REST v2 + PayPal/Venmo + Printful v2 & Printify POD
+- **Infrastructure:** Railway (`Core` + Postgres + PgBouncer), Cloudflare (CDN, WAF, R2, Cloudflare for SaaS)
 
-## Get Started
-
-```bash
-git clone https://github.com/The-Angel-OS/angels-os.git
-cd angels-os
-pnpm install
-cp .env.example .env.local
-pnpm dev
-```
-
-Or just **download Nimue, sign in with Google, and read.** The rest you can ask for.
+---
 
 ## The Constitution
 
@@ -106,19 +95,21 @@ Every feature is evaluated against five articles:
 
 - **Article I** — Rights: Dignity, Transparency, Service, Non-Harm, Sovereignty, Portability
 - **Article II** — Anti-Demonic Safeguards: No social credit, no manipulation, no extraction
-- **Article III** — AI Conduct: Human confirmation before irreversible actions
+- **Article III** — AI Conduct: Human confirmation before irreversible actions (*Constitutional Airlock*)
 - **Article IV** — AI Bus Protocol: Observability, consent, transparency
-- **Article V** — Ultimate Fair: economic model, Toward-53 principle
+- **Article V** — Ultimate Fair: Transparent creator-first economics (*Toward-53*)
 
 **If a feature violates the Constitution, it doesn't ship.**
 
+---
+
 ## Contributing
 
-Read the [Constitution](https://github.com/The-Angel-OS/angels-os/blob/main/docs/architecture/CONSTITUTION.md). Pick an [issue](https://github.com/The-Angel-OS/angels-os/issues). Follow the test pattern: pure TypeScript engines with zero Payload imports, tested first. AI agents are welcome contributors.
+Read the [Constitution](https://github.com/The-Angel-OS/angels-os/blob/main/docs/architecture/CONSTITUTION.md) and [`AGENTS.md`](https://github.com/The-Angel-OS/angels-os/blob/main/AGENTS.md). Pick an [issue](https://github.com/The-Angel-OS/angels-os/issues). Follow the test pattern: pure TypeScript engines with zero Payload imports, tested first.
 
 ## Literary DNA
 
-Holons from Daniel Suarez. Ship Minds from Iain M. Banks. Nimue Alban from David Weber. The White Entity from David Brin. GNU from Terry Pratchett. 42 + 11 = 53 from Douglas Adams. The Federation from Gene Roddenberry. And the Seed from Neal Stephenson's *Diamond Age* — the book that teaches its reader and grows with them, which is exactly what the Library wants to be. Speculative fiction isn't decoration here; it's the spec. We paint the fairest picture of the future we can, then build toward it.
+Holons from Daniel Suarez. Ship Minds from Iain M. Banks. Nimue Alban from David Weber. The White Entity from David Brin. GNU from Terry Pratchett. 42 + 11 = 53 from Douglas Adams. The Federation from Gene Roddenberry.
 
 ---
 
