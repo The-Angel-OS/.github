@@ -2,14 +2,18 @@
 
 # The Angel OS Foundation
 
-**The federated cooperative operating system. Everyone gets an Angel.**
+**Build Your Universe. Own Your Community. Monetize Your Work.**
 
-[![Live](https://img.shields.io/badge/Live-spacesangels.com-gold?style=for-the-badge)](https://spacesangels.com)
-[![Version](https://img.shields.io/badge/v0.33.0--dev-blue?style=for-the-badge)]()
-[![Tests](https://img.shields.io/badge/4%2C880_tests-brightgreen?style=for-the-badge)]()
-[![Constitutional](https://img.shields.io/badge/AI-Constitutional-gold?style=for-the-badge)]()
+[![Live](https://img.shields.io/badge/Live-spacesangels.com-f59e0b?style=for-the-badge)](https://spacesangels.com)
+[![Stack](https://img.shields.io/badge/Payload_3.x_%2B_Next.js_%2B_pgvector-0b1020?style=for-the-badge)](https://github.com/The-Angel-OS/angels-os)
+[![AI](https://img.shields.io/badge/Google_Gemini_%2B_LEO_2.0-4285F4?style=for-the-badge)](#leo--your-guardian-angel)
+[![Constitutional](https://img.shields.io/badge/AI-Constitutional-gold?style=for-the-badge)](#the-constitution)
 
 *What if AI actually liked people?*
+
+<br />
+
+<img src="https://raw.githubusercontent.com/The-Angel-OS/angels-os/main/docs/assets/angel-os-showcase.gif" alt="Angel OS Live Feature Showcase — Flagship Portal, LEO AI Chat, Community Spaces, 60-Second YouTube Provisioner, 3D Geo-Atlas & Video Transcript RAG" width="900" />
 
 </div>
 
@@ -17,73 +21,73 @@
 
 ## The Idea
 
-Angel OS is a federated platform where every business, ministry, and community gets a sovereign AI guardian angel — **LEO** — running on infrastructure they own. No landlord. No algorithm you don't control. No extraction.
+**Angel OS** is a sovereign, multi-tenant creator and business operating system where every creator, ministry, coach, and independent business gets a living portal and a constitutional Guardian Angel — **LEO** — without landlords, algorithmic throttling, or \$140/mo SaaS sprawl.
 
-**The platform IS the mesh. The AI Bus IS the protocol. The Constitution IS the ACL.**
+**The platform IS the universe. Spaces IS the living community. The Constitution IS the ACL.**
 
-Each node in the federation is called an **Enterprise**. Enterprises are not customers of Angel OS — they ARE Angel OS in their territory. They run the instance, serve creators and businesses (called **Endeavors**), and earn 20% of all revenue on their node.
+Instead of stitching together Patreon + Shopify + Circle + Calendly + Mailchimp, anyone can paste a YouTube `@handle` at [spacesangels.com/start](https://spacesangels.com/start) and launch a sovereign portal with Spaces, LEO trained on their back-catalog, memberships, events, bookings, and Print-on-Demand merch in under 60 seconds.
 
-## The Constitutional Split
+---
 
-Every transaction. Automatic. Immediate. No invoicing.
+## Transparent Creator Economics
 
-| Share | Recipient |
-|:-----:|-----------|
-| **70%** | Endeavor owner — the creator, business, or cause generating value |
-| **20%** | Enterprise operator — the sovereign platform node |
-| **4%** | Angel OS protocol — infrastructure and LEO |
-| **1%** | Flagship — federation stewardship |
-| **5%** | Justice Fund — Guardian Angels for the underserved |
+| Plan | Monthly | Platform Fee | What's Unlocked |
+| :--- | :---: | :---: | :--- |
+| **Starter (Preview)** | **\$0/mo** | **5%** | Instant `handle.spacesangels.com`, public YouTube video mirror, pages/posts/donations |
+| **Creator** *(flagship)* | **\$10/mo** | **4%** | Memberships, LEO Site AI + YouTube RAG, Spaces community, Events, Bookings, POD Merch, Custom Domain |
+| **Creator Pro** | **\$29/mo** | **1.5%** | Everything in Creator + white-label footer, native CRM & broadcasts, 3 portals |
+| **Studio** | **\$79/mo** | **0%** | Everything in Pro + 10 portals, 0% platform fee, team seats |
 
-> **The Toward-53 Principle:** The split always evolves toward creators keeping more. This direction is constitutionally unalterable. The asymptotic target is 53% as a floor.
+> **The Toward-53 Principle:** Economics always evolve toward creators keeping more.
+
+---
 
 ## LEO — Your Guardian Angel
 
-LEO is not a chatbot bolted onto a platform. LEO **is** the platform during onboarding. 117 tools. Manages both sides of every transaction. Speaks on the web, on the phone (Vapi), on Discord, and through the API (MCP).
+LEO is not a chatbot bolted onto a static page. LEO is wired directly into your portal's operating system — synced across the public Brochure bubble, Dashboard sidebar, and Spaces (`dm-{userId}-leo`), and accessible to external AI assistants over **Sovereign Remote MCP + OAuth 2.1**.
 
 **LEO manages:**
-- Product creation, inventory, and order fulfillment
-- Appointment scheduling and cancellation
-- Financial reporting with constitutional revenue splits
-- Federation health monitoring and weather reports
-- Customer relationships, analytics, and trend detection
-- Emergency alerts, task delegation, and incident documentation
+- Pages, posts, navigation menus, 301 redirects, and Role × Permission Matrix rules
+- Storefront products, Printful/Printify Print-on-Demand fulfillment, events, and 1-on-1 bookings
+- Cross-archive **YouTube Transcript RAG** (`pgvector` HNSW + full-text `tsvector`) with clickable `[MM:SS]` video citations
+- Live **Scheduled Jobs** (inspect, pause, run, and hot-swap cadence from `5m` to `Weekly`) and **Recycle Bin** 1-click restores
+- **KDP & Coloring Book Studio** planning, B&W line-art generation, and print-ready PDF assembly
+- **Constitutional Airlock** human-approval links before any irreversible action
 
-## What's Built
+---
 
-| Layer | What's There |
-|-------|-------------|
-| **Core** | 42 collections, 15 engines, 77 API endpoints, multi-tenant architecture |
-| **AI** | 117 LEO tools, smart 4-tier model routing, constitutional prompt, SSE streaming |
-| **Commerce** | Products, cart, orders, Angel Token queue, Stripe Direct Charges, booking system |
-| **Federation** | Trust chain, pheromone grid, workload engine, dispatch routing, pulse API, governance |
-| **Connectors** | Discord bots (multi-tenant), Vapi voice AI, email bridge, MCP protocol |
-| **Testing** | 4,880 unit tests + 14 E2E suites across 216 test files |
+## What's Live in Production
+
+| Layer | Capabilities |
+| :--- | :--- |
+| **Core Platform** | Multi-tenant Payload CMS 3.x + Next.js + PostgreSQL (`pgvector`) on Railway & Cloudflare for SaaS custom domains |
+| **AI & RAG** | Pure Google AI stack (Gemini 2.5 Flash / Pro), modular LEO 2.0 creator/ops tools, 11,480+ indexed YouTube transcript chunks |
+| **Community Spaces** | Real-time channels, `@mention` user picker, per-space email copies & **Guardian Angel Daily/Weekly Digest** cron, polls, Kanban tasks, notes, `BookViewer`, Media Lightbox, and LiveKit voice/video with captions |
+| **Monetization** | **Square** (cards, Apple Pay, Google Pay, Multi-Tenant OAuth + `app_fee_money`) + **PayPal/Venmo** dual-rail checkout, Patreon-style `JoinToUnlockModal` memberships, paid events, 1-on-1 bookings, and Printful v2 / Printify POD |
+| **Management Suite** | Unified Site Menu Studio, In-Context Edit Mode, Editable Scheduled Jobs Console, Recycle Bin, Role × Permission Matrix, 301 Redirects, Site Blueprints, ServiceNow-lite Support Ticketing, and KDP Book Studio |
+| **Remote MCP** | RFC 9728 / OAuth 2.1 (PKCE S256) + Portal API Keys (`aos_live_...`), server-side tenant pinning, Constitutional Airlock, 1-click revocation |
+| **Live Portals** | [spacesangels.com](https://spacesangels.com) · [mlb.spacesangels.com](https://mlb.spacesangels.com) · [uap.spacesangels.com](https://uap.spacesangels.com) · [nde.spacesangels.com](https://nde.spacesangels.com) · [clearwater-cruisin.spacesangels.com](https://clearwater-cruisin.spacesangels.com) |
+
+---
 
 ## Repositories
 
 | Repo | Description |
-|------|-------------|
-| **[angels-os](https://github.com/The-Angel-OS/angels-os)** | The core platform — Payload CMS 3.77 + Next.js 16 + PostgreSQL |
+| :--- | :--- |
+| **[angels-os](https://github.com/The-Angel-OS/angels-os)** | The core platform — Payload CMS 3.x + Next.js + PostgreSQL (`pgvector`) + LEO 2.0 + Spaces + Dual-Rail Payments |
+
+---
 
 ## Tech Stack
 
-**Backend:** Payload CMS 3.77, Next.js 16, PostgreSQL, TypeScript strict
-**AI:** Google Gemini 2.5 Pro + Claude Sonnet 4.6 + OpenRouter
-**Frontend:** React 19, Tailwind CSS 4, Shadcn UI, Radix Primitives
-**Real-time:** Server-Sent Events, LiveKit (voice/video)
-**Payments:** Stripe Connect Direct Charges with constitutional splits
-**Deployment:** Vercel (serverless) — self-hosting via Docker Compose planned
+- **Backend:** Payload CMS 3.x, Next.js, PostgreSQL + `pgvector`, TypeScript strict
+- **AI:** Google Gemini 2.5 Flash / Pro + `text-embedding-004` (`vector(768)` HNSW)
+- **Frontend:** React 19, Tailwind CSS 4, Shadcn UI, Radix Primitives, WebGL 3D `GlobeAtlas`
+- **Real-Time:** Server-Sent Events (SSE), LiveKit (adaptive simulcast voice/video + captions)
+- **Payments & Fulfillment:** Square REST v2 + PayPal/Venmo + Printful v2 & Printify POD
+- **Infrastructure:** Railway (`Core` + Postgres + PgBouncer), Cloudflare (CDN, WAF, R2, Cloudflare for SaaS)
 
-## Get Started
-
-```bash
-git clone https://github.com/The-Angel-OS/angels-os.git
-cd angels-os
-pnpm install
-cp .env.example .env.local
-pnpm dev
-```
+---
 
 ## The Constitution
 
@@ -91,17 +95,17 @@ Every feature is evaluated against five articles:
 
 - **Article I** — Rights: Dignity, Transparency, Service, Non-Harm, Sovereignty, Portability
 - **Article II** — Anti-Demonic Safeguards: No social credit, no manipulation, no extraction
-- **Article III** — AI Conduct: Human confirmation before irreversible actions
+- **Article III** — AI Conduct: Human confirmation before irreversible actions (*Constitutional Airlock*)
 - **Article IV** — AI Bus Protocol: Observability, consent, transparency
-- **Article V** — Ultimate Fair: economic model, Toward-53 principle
+- **Article V** — Ultimate Fair: Transparent creator-first economics (*Toward-53*)
 
 **If a feature violates the Constitution, it doesn't ship.**
 
+---
+
 ## Contributing
 
-Read the [Constitution](https://github.com/The-Angel-OS/angels-os/blob/main/docs/architecture/CONSTITUTION.md). Pick an [issue](https://github.com/The-Angel-OS/angels-os/issues). Follow the test pattern: pure TypeScript engines with zero Payload imports, tested first.
-
-AI agents are welcome contributors. Start with [HANDOFF.md](https://github.com/The-Angel-OS/angels-os/blob/main/HANDOFF.md).
+Read the [Constitution](https://github.com/The-Angel-OS/angels-os/blob/main/docs/architecture/CONSTITUTION.md) and [`AGENTS.md`](https://github.com/The-Angel-OS/angels-os/blob/main/AGENTS.md). Pick an [issue](https://github.com/The-Angel-OS/angels-os/issues). Follow the test pattern: pure TypeScript engines with zero Payload imports, tested first.
 
 ## Literary DNA
 
